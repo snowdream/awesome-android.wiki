@@ -13,7 +13,7 @@
 如果你是一名Android开发者，看完本文档后，希望加入我们一起维护这个项目，请通过以下方式联系我们。
 
 * Email：yanghui1986527#gmail.com
-* QQ Group: 529327615    
+* QQ Group: 82695646    
 
 ### 加入要求
 1. Android开发者
